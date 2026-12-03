@@ -1,13 +1,19 @@
 ### Hi there 👋
 
-- 🏠  My name is João Paulo and I'm a Brazilian living in the Netherlands
-- 🌱  I’m currently working in a Platform Team, we are creating a product to reduce cognitive load from our engineers.
-- 📫  How to reach me: https://twitter.com/john_owl
-- 📄  My Blog in portuguese http://blog.johnowl.com/
-- 📄  My Blog in English [https://medium.com/@johnowl](https://medium.com/@johnowl) 
+- 🏠  I'm João Paulo, a Brazilian software engineer living in the Netherlands, with 20 years of experience
+- 🌱  I work in a Platform Engineering team at Rabobank: we create standards and reduce the cognitive load of developers with a self-service platform. I'm also the Java Chapter Lead
+- 🎤  I organise the **Server Side Chat** meetup in Eindhoven
+- 🌴  My interactive 3D résumé: **[joaogom.es](https://joaogom.es)**
+- 📄  I write in English on [Medium](https://medium.com/@johnowl) and in Portuguese on [my blog](https://blog.johnowl.com/)
+- 📫  [LinkedIn](https://www.linkedin.com/in/jpg01/)
 
 ### My projects
-- [Feature toggle system written in Kotlin](https://github.com/johnowl/owl-rules)
+
+- **[Joomiz](https://joomiz.com)** — your platform team builds the golden path, feature teams ship on it. Deployments described in a `joomiz.yaml`, with validate / plan / apply, secrets in a vault and an audit trail *(beta)*
+- **[Static Motors](https://static-motors.johnowl.com)** — used cars, zero servers: faceted search over 100,000 listings running entirely in the browser with Roaring bitmaps · [code](https://github.com/johnowl/static-motors)
+- **[Owl Rules](https://github.com/johnowl/owl-rules)** — rule engine in Kotlin with its own boolean language, used at Itaú Unibanco as the engine of a feature flag system
+- **[OAS Spring Boot Gateway](https://github.com/johnowl/oas-spring-boot-gateway)** — non-blocking API gateway driven by OpenAPI files
+- **[joaogom.es](https://github.com/johnowl/joaogom.es)** — my résumé as a beachfront restaurant, built with Three.js
 
 ### Latest posts on my blog
 
