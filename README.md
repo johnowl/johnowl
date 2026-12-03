@@ -1,7 +1,7 @@
 ### Hi there 👋
 
 - 🏠  I'm João Paulo, a Brazilian software engineer living in the Netherlands, with 20 years of experience
-- 🌱  I work in a Platform Engineering team at Rabobank: we create standards and reduce the cognitive load of developers with a self-service platform. I'm also the Java Chapter Lead
+- 🌱  I work in a Platform Engineering team at Rabobank: we create standards and reduce the cognitive load of developers with a self-service platform.
 - 🎤  From 2024 to early 2025 I organised the **Server Side Chat** meetup in Eindhoven
 - 🌴  My interactive 3D résumé: **[joaogom.es](https://joaogom.es)**
 - 📄  I write in English on [Medium](https://medium.com/@johnowl) and in Portuguese on [my blog](https://blog.johnowl.com/)
